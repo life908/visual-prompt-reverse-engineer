@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "scenario": "ecommerce-swap",
+  "aspect_ratio": "3:4",
+  "structure_type": "ecommerce-hero",
+  "render_mode": "dual_reference_swap",
+  "signature_traits": [
+    "深岩灰微磨砂台面占底部32%并带真实产品底部软接触投影",
+    "左上方30度工业棚拍主光在铝合金倒角处拉出锐利轮廓高光",
+    "右侧三枚圆角矩形卖点徽章左侧均带3px高饱和工业橙色竖条"
+  ],
+  "replacement_plan": {
+    "reference_a_role": "锁定参考图A的拍摄机位、30度侧顶柔光、深岩灰台面氛围与右侧三枚卖点徽章排版位置",
+    "reference_b_role": "锁定参考图B中自家磨砂炭黑铝合金便携储能电源的提手弧度、散热格栅、前排直流与交流接口布局及自有品牌铭牌",
+    "remove_elements": [
+      "原参考图A中央的绿色塑料外壳竞品便携电源机身与折叠提手",
+      "原竞品正面印刷的白色旧品牌Logo与型号丝印",
+      "原图左上角白色加粗英文标语与2000W MAX旧圆形徽章",
+      "原图右侧三条旧卖点文案及底部旧规格参数横条"
+    ],
+    "inject_subject": "Reference B中的自家磨砂炭黑阳极氧化铝合金便携储能电源（正面带双数显屏与防水硅胶端口盖）",
+    "keep_invariants": [
+      "3:4竖屏商业摄影构图与产品占画面高度54%的视觉体量",
+      "左上方主柔光方向与深岩灰台面接触反射光影",
+      "顶部18%标题安全区与右侧35%宽度三栏卖点卡布局"
+    ]
+  },
+  "pages": [
+    {
+      "page_id": "hero-01",
+      "page_role": "main_hero_swap",
+      "prompt_zh": "【风格与媒介】商业工业棚拍摄影，30度左上方大柔光箱主光配合深岩灰无缝背景与微磨砂石材台面，整体呈现硬朗精准的工业设备质感。\n【核心识别特征】深岩灰微磨砂台面占底部32%并带真实产品底部软接触投影；左上方主光在金属倒角处拉出清晰轮廓高光；右侧三枚半透明深灰圆角卖点徽章左侧均带3px高饱和工业橙色竖条。\n【色板与比例】背景碳黑#1B1C1B（13.1%）与#0C0C0C（10.0%），深岩灰台面#2A2A2A（15.8%）与#262626（12.1%），冷白文字#F8FAFC，工业橙#F97316作为强调点缀，彻底清除原图亮绿#9BB047（13.3%）色块。画幅比例3:4。\n【参考职责与全部清除】严格继承参考图A的拍摄机位、布光方向、背景色调与右侧卖点版式；中央产品100%采用参考图B中的自家磨砂炭黑铝合金便携储能电源，完整保持图B的提手弧度、散热格栅与前排接口分布。将原参考图A中央的绿色外壳竞品电源、旧品牌Logo、左上角旧圆形徽章以及右侧旧卖点文字全部彻底移除。\n【画面融合与新文案】自家产品斜置15度稳稳立于台面中央（约占画面高度54%），底部产生自然接地投影。画面内仅渲染以下指定文字：顶部居中主标题「1500Wh 工业级移动备电」；右侧三枚徽章依次写「IP65 防尘防水」「1.5h 极速满电」「-20℃ 低温稳供」。\n【收尾约束】除上述指定文字外不出现任何额外字母、数字、水印或未授权认证标志。",
+      "prompt_en": "Commercial industrial studio photography, 3:4 aspect ratio, combining the camera angle, 30-degree top-left softbox rim lighting, matte dark slate surface (#2A2A2A) against dark charcoal background (#1B1C1B), and right-side 3-badge callout topology from Reference A with the exact matte charcoal anodized aluminum portable power station silhouette, dual digital display, and port layout from Reference B. Completely remove the competitor lime-green (#9BB047) plastic power station, old front brand logo, top-left circular badge, and all original text from Reference A. Place the Reference B unit cleanly on the slate surface at a 15-degree angle occupying 54% of frame height with realistic contact shadow and metallic edge reflections. Render only the specified crisp white (#F8FAFC) text with 3px industrial orange (#F97316) left accent bars: top headline '1500Wh Industrial Backup' and three right badges 'IP65 Sealed', '1.5h Fast Charge', '-20C Cold Output'. No extra text, no watermarks, no unverified certification icons."
+    }
+  ],
+  "originality_constraints": [
+    "不得保留原竞品图中的任何商标、品牌词、旧型号丝印与角标",
+    "仅呈现己方真实实测的规格参数与外观结构",
+    "不虚构未取得资质的第三方安全认证徽章"
+  ]
+}

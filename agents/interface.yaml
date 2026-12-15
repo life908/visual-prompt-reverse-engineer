@@ -1,0 +1,25 @@
+skill_id: visual-prompt-reverse-engineer
+title: Visual Prompt Reverse Engineer
+version: "1.0.0"
+inputs:
+  - reference_images
+  - target_product_images
+  - customer_scenario_goal
+outputs:
+  - visual_dna_json
+  - readable_reverse_report
+  - executable_prompts
+permissions:
+  filesystem: workspace-scoped
+  network: none
+  secrets: none
+exclusions:
+  - source_logo_copying
+  - watermark_retention
+  - unverified_certification_badges
+interface:
+  display_name: 图片反推提示词工程 Skill
+  short_description: 从参考图量化提取色板、骨架与识别特征，支持新媒体图文套版、竞品电商图换自家产品、工业棚拍/爆炸图与品牌海报复刻。
+  default_prompt: 请根据我的场景需求对这张参考图进行量化反推，输出可读报告与可校验的 visual-dna.json。
+compatibility:
+  adapter_targets: [claude, codex, antigravity, cursor, generic]

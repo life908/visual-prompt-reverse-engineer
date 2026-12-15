@@ -1,0 +1,20 @@
+{
+  "name": "visual-prompt-reverse-engineer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "maintainer": "Wen Xu (徐汶 / 老徐聊工厂AI)",
+  "website": "https://zhizaofde.com",
+  "updated_at": "2026-12-15",
+  "status": "active",
+  "scenarios": [
+    "social-card",
+    "ecommerce-swap",
+    "poster-kv",
+    "industrial-photo",
+    "series-template"
+  ],
+  "dependencies": {
+    "python": ">=3.10",
+    "packages": ["Pillow"]
+  }
+}
