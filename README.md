@@ -20,6 +20,10 @@
 
 这个 Skill 不靠“碰运气式提示词”，而是像机械制图员一样，先把参考图拆解成**可量化、可校验、可局部手术修复**的工程规格（`Visual DNA`）。
 
+### 原生适配国产大模型（GLM / DeepSeek 均可跑出很好效果）
+
+很多团队担心提示词 Skill 离开海外闭源大模型就失效。本工具包把最容易漂移的**像素比例测绘、MEDIANCUT 8 色提取、局部切条放大（`probe.py`）和结构校验（`validate_visual_dna.py`）**全部下沉到了确定性 Python 代码与结构化规则里，**专门适配国产大模型**：实测使用 **GLM**（视觉读图+结构化编译）和 **DeepSeek**（骨架拆解+双图换品提示词编译与症状修复），都能稳定跑出高质量、零残留的可执行提示词，中小制造企业无需高昂海外接口成本即可直接落地。
+
 ---
 
 ## 五大核心应用场景（Scenario Router）
@@ -174,4 +178,4 @@ visual-prompt-reverse-engineer/
 - `industrial-photo`: Studio lighting geometry and anti-stacking constraints for industrial exploded views.
 - `series-template`: Three-part decoupled templates (`style_lock` + `layout_template` + `content_slot`) for zero-drift batch production.
 
-Maintained by **Wen Xu (徐汶)**, Manufacturing AI / Forward Deployed Engineer ([zhizaofde.com](https://zhizaofde.com)). If this helps your workflow, please give the repo a **Star**.
+Maintained by **Wen Xu (徐汶)**, Manufacturing AI / Forward Deployed Engineer ([zhizaofde.com](https://zhizaofde.com)). Model-agnostic and tested to work reliably with domestic Chinese LLMs (**GLM**, **DeepSeek**) as well as **Claude**, **Gemini**, and **GPT**. If this helps your workflow, please give the repo a **Star**.

@@ -14,6 +14,8 @@ metadata:
 
 本 Skill 是通用的视觉逆向工程层，适用于 **新媒体图文模仿创作、竞品电商图换自家产品、品牌海报/展会主视觉复刻、工业棚拍与爆炸拆解图、多 SKU/系列风格锁沉淀**。
 
+> **模型适配性**：本 Skill 针对多模型环境做了工程化降槛——因为 `probe.py` 提前把尺寸比例、HEX 色板与局部放大切片定量化，且 `validate_visual_dna.py` 与 `symptom-fix.md` 锁死了空间与清除约束，**不仅兼容 Claude / Gemini / GPT，也深度适配国产大模型（GLM、DeepSeek 均可直接跑出稳定高质量的提示词与换品方案）**。
+
 ---
 
 ## 第 0 步：客户需求判定与场景路由（Scenario Router）

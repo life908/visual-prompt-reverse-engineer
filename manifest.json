@@ -13,6 +13,13 @@
     "industrial-photo",
     "series-template"
   ],
+  "compatible_models": [
+    "GLM",
+    "DeepSeek",
+    "Claude",
+    "Gemini",
+    "GPT"
+  ],
   "dependencies": {
     "python": ">=3.10",
     "packages": ["Pillow"]
